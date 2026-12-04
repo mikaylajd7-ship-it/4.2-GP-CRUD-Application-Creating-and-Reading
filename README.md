@@ -34,8 +34,4 @@ npm start
 ```
 The root `start` script launches Angular and the Express API together. Open `http://localhost:4200/`. The API listens on port `8000`.
 
-## Required screenshots
-The `screenshots/` folder includes the starter book list, updated list with Add Book navigation, blank Add Book form, completed Add Book form using Mikayla Dickerson as the author, and the list after the new book is added. The included screenshots are illustrative mockups, not live captures from a browser connected to MongoDB. Replace them with actual VS Code/browser screenshots after running the app locally or in VCASTLE before submission if live captures are required.
 
-## GitHub submission
-Create a public repository named `CRUD-Create-Read-Booklist`, select the Node `.gitignore`, then upload/push this project. Add your instructor as a collaborator using the GitHub repository Settings > Collaborators page. The local project folder is ready to commit, but this package does not create a remote GitHub repository or invite a collaborator.
